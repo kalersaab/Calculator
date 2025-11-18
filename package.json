@@ -9,6 +9,14 @@
     "start": "react-native start",
     "test": "jest"
   },
+  "codegenConfig": {
+     "name": "CalculatorSpecs",
+     "type": "modules",
+     "jsSrcsDir": "specs",
+     "android": {
+       "javaPackageName": "com.calculator"
+     }
+   },
   "dependencies": {
     "react": "19.1.1",
     "react-native": "0.82.1",
